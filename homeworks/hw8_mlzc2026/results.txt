@@ -1,0 +1,8 @@
+{
+  "output_dir": "runs/reference",
+  "parameters": 20073473,
+  "baseline_median_train_accuracy": 0.808125,
+  "baseline_train_loss_std_population": 0.13934081710280125,
+  "augmented_mean_evaluation_loss": 0.5754524249490813,
+  "augmented_last_five_evaluation_accuracy": 0.7233830845771144
+}
