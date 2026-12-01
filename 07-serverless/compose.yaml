@@ -1,0 +1,20 @@
+name: mlzc_serverless
+services:
+  floci:
+    image: floci/floci:latest
+    container_name: floci
+    restart: unless-stopped
+    ports: 
+      - "4566:4566"
+    env_file:
+      - .env
+    volumes:
+      - ./.floci:/app/data
+      - /var/run/docker.sock:/var/run/docker.sock
+    networks:
+      - default
+    
+networks:
+  default:
+    name: mlzc_net
+    driver: bridge
