@@ -1,0 +1,91 @@
+LAST SEEN   TYPE      REASON                    OBJECT                                            MESSAGE
+42m         Normal    Starting                  node/mlzc-control-plane                           
+42m         Normal    Starting                  node/mlzc-control-plane                           Starting kubelet.
+42m         Normal    NodeHasSufficientPID      node/mlzc-control-plane                           Node mlzc-control-plane status is now: NodeHasSufficientPID
+42m         Normal    NodeHasNoDiskPressure     node/mlzc-control-plane                           Node mlzc-control-plane status is now: NodeHasNoDiskPressure
+42m         Normal    NodeHasSufficientMemory   node/mlzc-control-plane                           Node mlzc-control-plane status is now: NodeHasSufficientMemory
+42m         Normal    NodeAllocatableEnforced   node/mlzc-control-plane                           Updated Node Allocatable limit across pods
+42m         Normal    RegisteredNode            node/mlzc-control-plane                           Node mlzc-control-plane event: Registered Node mlzc-control-plane in Controller
+42m         Normal    NodeReady                 node/mlzc-control-plane                           Node mlzc-control-plane status is now: NodeReady
+34m         Normal    Scheduled                 pod/clothing-classifier-5545d7fb85-9jdjx          Successfully assigned default/clothing-classifier-5545d7fb85-9jdjx to mlzc-control-plane
+34m         Normal    Scheduled                 pod/clothing-classifier-5545d7fb85-5n2wc          Successfully assigned default/clothing-classifier-5545d7fb85-5n2wc to mlzc-control-plane
+34m         Normal    ScalingReplicaSet         deployment/clothing-classifier                    Scaled up replica set clothing-classifier-5545d7fb85 from 0 to 2
+34m         Normal    SuccessfulCreate          replicaset/clothing-classifier-5545d7fb85         Created pod: clothing-classifier-5545d7fb85-9jdjx
+34m         Normal    SuccessfulCreate          replicaset/clothing-classifier-5545d7fb85         Created pod: clothing-classifier-5545d7fb85-5n2wc
+32m         Warning   Failed                    pod/clothing-classifier-5545d7fb85-5n2wc          Error: ErrImageNeverPull
+32m         Warning   Failed                    pod/clothing-classifier-5545d7fb85-9jdjx          Error: ErrImageNeverPull
+32m         Warning   ErrImageNeverPull         pod/clothing-classifier-5545d7fb85-9jdjx          Container image "clothing-classifier:v1" is not present with pull policy of Never
+32m         Warning   ErrImageNeverPull         pod/clothing-classifier-5545d7fb85-5n2wc          Container image "clothing-classifier:v1" is not present with pull policy of Never
+29m         Normal    SuccessfulCreate          replicaset/clothing-classifier-5545d7fb85         Created pod: clothing-classifier-5545d7fb85-s9cc6
+29m         Normal    SuccessfulCreate          replicaset/clothing-classifier-5545d7fb85         Created pod: clothing-classifier-5545d7fb85-5wg6p
+29m         Normal    Scheduled                 pod/clothing-classifier-5545d7fb85-5wg6p          Successfully assigned default/clothing-classifier-5545d7fb85-5wg6p to mlzc-control-plane
+29m         Normal    Scheduled                 pod/clothing-classifier-5545d7fb85-s9cc6          Successfully assigned default/clothing-classifier-5545d7fb85-s9cc6 to mlzc-control-plane
+29m         Normal    ScalingReplicaSet         deployment/clothing-classifier                    Scaled up replica set clothing-classifier-5545d7fb85 from 0 to 2
+29m         Normal    Started                   pod/clothing-classifier-5545d7fb85-s9cc6          Container started
+29m         Normal    Created                   pod/clothing-classifier-5545d7fb85-s9cc6          Container created
+29m         Normal    Pulled                    pod/clothing-classifier-5545d7fb85-s9cc6          Container image "clothing-classifier:v1" already present on machine and can be accessed by the pod
+20m         Normal    Pulled                    pod/clothing-classifier-5545d7fb85-h4fnk          Container image "clothing-classifier:v1" already present on machine and can be accessed by the pod
+20m         Normal    SuccessfulCreate          replicaset/clothing-classifier-5545d7fb85         Created pod: clothing-classifier-5545d7fb85-hqmq6
+20m         Normal    Started                   pod/clothing-classifier-5545d7fb85-hqmq6          Container started
+20m         Normal    Created                   pod/clothing-classifier-5545d7fb85-hqmq6          Container created
+20m         Normal    Pulled                    pod/clothing-classifier-5545d7fb85-hqmq6          Container image "clothing-classifier:v1" already present on machine and can be accessed by the pod
+20m         Normal    SuccessfulCreate          replicaset/clothing-classifier-5545d7fb85         Created pod: clothing-classifier-5545d7fb85-h4fnk
+20m         Normal    Scheduled                 pod/clothing-classifier-5545d7fb85-hqmq6          Successfully assigned default/clothing-classifier-5545d7fb85-hqmq6 to mlzc-control-plane
+20m         Normal    ScalingReplicaSet         deployment/clothing-classifier                    Scaled up replica set clothing-classifier-5545d7fb85 from 2 to 4
+20m         Normal    Started                   pod/clothing-classifier-5545d7fb85-h4fnk          Container started
+20m         Normal    Created                   pod/clothing-classifier-5545d7fb85-h4fnk          Container created
+20m         Normal    Scheduled                 pod/clothing-classifier-5545d7fb85-h4fnk          Successfully assigned default/clothing-classifier-5545d7fb85-h4fnk to mlzc-control-plane
+20m         Normal    SuccessfulRescale         horizontalpodautoscaler/clothing-classifier-hpa   New size: 4; reason: cpu resource utilization (percentage of request) above target
+20m         Warning   Unhealthy                 pod/clothing-classifier-5545d7fb85-5wg6p          Liveness probe failed: Get "http://10.244.0.7:8080/health": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+20m         Normal    Killing                   pod/clothing-classifier-5545d7fb85-5wg6p          Container clothing-classifier failed liveness probe, will be restarted
+20m         Warning   Unhealthy                 pod/clothing-classifier-5545d7fb85-5wg6p          Readiness probe failed: Get "http://10.244.0.7:8080/health": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+19m         Normal    Started                   pod/clothing-classifier-5545d7fb85-5wg6p          Container started
+19m         Normal    Pulled                    pod/clothing-classifier-5545d7fb85-5wg6p          Container image "clothing-classifier:v1" already present on machine and can be accessed by the pod
+19m         Warning   Unhealthy                 pod/clothing-classifier-5545d7fb85-5wg6p          Readiness probe failed: Get "http://10.244.0.7:8080/health": dial tcp 10.244.0.7:8080: connect: connection refused
+19m         Normal    Created                   pod/clothing-classifier-5545d7fb85-5wg6p          Container created
+14m         Normal    Killing                   pod/clothing-classifier-5545d7fb85-hqmq6          Stopping container clothing-classifier
+14m         Normal    SuccessfulRescale         horizontalpodautoscaler/clothing-classifier-hpa   New size: 2; reason: All metrics below target
+14m         Normal    Killing                   pod/clothing-classifier-5545d7fb85-5wg6p          Stopping container clothing-classifier
+14m         Normal    ScalingReplicaSet         deployment/clothing-classifier                    Scaled down replica set clothing-classifier-5545d7fb85 from 4 to 2
+14m         Normal    SuccessfulDelete          replicaset/clothing-classifier-5545d7fb85         Deleted pod: clothing-classifier-5545d7fb85-hqmq6
+14m         Normal    SuccessfulDelete          replicaset/clothing-classifier-5545d7fb85         Deleted pod: clothing-classifier-5545d7fb85-5wg6p
+13m         Normal    Killing                   pod/clothing-classifier-5545d7fb85-s9cc6          Stopping container clothing-classifier
+13m         Normal    SuccessfulCreate          replicaset/clothing-classifier-5545d7fb85         Created pod: clothing-classifier-5545d7fb85-bwqdx
+13m         Normal    SuccessfulCreate          replicaset/clothing-classifier-5545d7fb85         Created pod: clothing-classifier-5545d7fb85-v8phn
+13m         Normal    Scheduled                 pod/clothing-classifier-5545d7fb85-bwqdx          Successfully assigned default/clothing-classifier-5545d7fb85-bwqdx to mlzc-control-plane
+13m         Normal    Killing                   pod/clothing-classifier-5545d7fb85-h4fnk          Stopping container clothing-classifier
+13m         Normal    Scheduled                 pod/clothing-classifier-5545d7fb85-v8phn          Successfully assigned default/clothing-classifier-5545d7fb85-v8phn to mlzc-control-plane
+13m         Warning   FailedGetScale            horizontalpodautoscaler/clothing-classifier-hpa   deployments.apps "clothing-classifier" not found
+12m         Normal    Scheduled                 pod/clothing-classifier-5545d7fb85-zx6zz          Successfully assigned default/clothing-classifier-5545d7fb85-zx6zz to mlzc-control-plane
+12m         Normal    Scheduled                 pod/clothing-classifier-5545d7fb85-x68c8          Successfully assigned default/clothing-classifier-5545d7fb85-x68c8 to mlzc-control-plane
+12m         Normal    Started                   pod/clothing-classifier-5545d7fb85-zx6zz          Container started
+12m         Normal    Created                   pod/clothing-classifier-5545d7fb85-zx6zz          Container created
+12m         Normal    Pulled                    pod/clothing-classifier-5545d7fb85-zx6zz          Container image "clothing-classifier:v1" already present on machine and can be accessed by the pod
+12m         Normal    SuccessfulCreate          replicaset/clothing-classifier-5545d7fb85         Created pod: clothing-classifier-5545d7fb85-x68c8
+12m         Normal    SuccessfulCreate          replicaset/clothing-classifier-5545d7fb85         Created pod: clothing-classifier-5545d7fb85-zx6zz
+12m         Normal    ScalingReplicaSet         deployment/clothing-classifier                    Scaled up replica set clothing-classifier-5545d7fb85 from 0 to 2
+7m20s       Warning   Unhealthy                 pod/clothing-classifier-5545d7fb85-x68c8          Liveness probe failed: Get "http://10.244.0.13:8080/health": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+7m20s       Normal    Killing                   pod/clothing-classifier-5545d7fb85-x68c8          Container clothing-classifier failed liveness probe, will be restarted
+7m19s       Warning   Unhealthy                 pod/clothing-classifier-5545d7fb85-x68c8          Readiness probe failed: Get "http://10.244.0.13:8080/health": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+6m58s       Normal    SuccessfulCreate          replicaset/clothing-classifier-5545d7fb85         Created pod: clothing-classifier-5545d7fb85-xfhcw
+6m58s       Normal    Scheduled                 pod/clothing-classifier-5545d7fb85-xfhcw          Successfully assigned default/clothing-classifier-5545d7fb85-xfhcw to mlzc-control-plane
+6m58s       Normal    Scheduled                 pod/clothing-classifier-5545d7fb85-tbmvg          Successfully assigned default/clothing-classifier-5545d7fb85-tbmvg to mlzc-control-plane
+6m58s       Normal    SuccessfulCreate          replicaset/clothing-classifier-5545d7fb85         Created pod: clothing-classifier-5545d7fb85-tbmvg
+6m58s       Normal    ScalingReplicaSet         deployment/clothing-classifier                    Scaled up replica set clothing-classifier-5545d7fb85 from 2 to 4
+6m58s       Normal    SuccessfulRescale         horizontalpodautoscaler/clothing-classifier-hpa   New size: 4; reason: cpu resource utilization (percentage of request) above target
+6m57s       Normal    Pulled                    pod/clothing-classifier-5545d7fb85-tbmvg          Container image "clothing-classifier:v1" already present on machine and can be accessed by the pod
+6m57s       Normal    Started                   pod/clothing-classifier-5545d7fb85-xfhcw          Container started
+6m57s       Normal    Created                   pod/clothing-classifier-5545d7fb85-xfhcw          Container created
+6m57s       Normal    Pulled                    pod/clothing-classifier-5545d7fb85-xfhcw          Container image "clothing-classifier:v1" already present on machine and can be accessed by the pod
+6m57s       Normal    Created                   pod/clothing-classifier-5545d7fb85-tbmvg          Container created
+6m57s       Normal    Started                   pod/clothing-classifier-5545d7fb85-tbmvg          Container started
+6m50s       Normal    Created                   pod/clothing-classifier-5545d7fb85-x68c8          Container created
+6m50s       Normal    Pulled                    pod/clothing-classifier-5545d7fb85-x68c8          Container image "clothing-classifier:v1" already present on machine and can be accessed by the pod
+6m50s       Warning   Unhealthy                 pod/clothing-classifier-5545d7fb85-x68c8          Readiness probe failed: Get "http://10.244.0.13:8080/health": dial tcp 10.244.0.13:8080: connect: connection refused
+6m50s       Normal    Started                   pod/clothing-classifier-5545d7fb85-x68c8          Container started
+88s         Normal    SuccessfulRescale         horizontalpodautoscaler/clothing-classifier-hpa   New size: 2; reason: All metrics below target
+88s         Normal    ScalingReplicaSet         deployment/clothing-classifier                    Scaled down replica set clothing-classifier-5545d7fb85 from 4 to 2
+88s         Normal    Killing                   pod/clothing-classifier-5545d7fb85-x68c8          Stopping container clothing-classifier
+88s         Normal    SuccessfulDelete          replicaset/clothing-classifier-5545d7fb85         Deleted pod: clothing-classifier-5545d7fb85-x68c8
+88s         Normal    Killing                   pod/clothing-classifier-5545d7fb85-xfhcw          Stopping container clothing-classifier
+88s         Normal    SuccessfulDelete          replicaset/clothing-classifier-5545d7fb85         Deleted pod: clothing-classifier-5545d7fb85-xfhcw
